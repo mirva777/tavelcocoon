@@ -1,0 +1,26 @@
+{
+  "origin": {"city": "Tashkent"},
+  "segments": [
+    {
+      "city": "Istanbul",
+      "arrival_date": "2025-12-01",
+      "departure_date": "2025-12-03"
+    },
+    {
+      "city": "Zurich",
+      "arrival_date": "2025-12-03",
+      "departure_date": "2025-12-06"
+    }
+  ],
+  "luggage_limit_kg": 20,
+  "activities": ["city_exploration", "skiing"],
+  "diet": {
+    "pattern": "omnivore",
+    "needs_halal": true,
+    "avoids_pork": false,
+    "avoids_beef": false,
+    "lactose_intolerant": false,
+    "gluten_sensitive": false,
+    "openness": "medium"
+  }
+}
